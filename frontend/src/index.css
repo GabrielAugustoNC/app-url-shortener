@@ -1,0 +1,28 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f172a; color: #f1f5f9; min-height: 100vh; padding: 2rem 1rem; }
+.layout { max-width: 700px; margin: 0 auto; }
+h1 { font-size: 1.5rem; margin-bottom: .2rem; }
+.subtitle { color: #94a3b8; font-size: .875rem; margin-bottom: 2rem; }
+.card { background: #1e293b; border: 1px solid #334155; border-radius: .75rem; padding: 1.5rem; margin-bottom: 1.5rem; }
+.card h2 { font-size: 1rem; color: #60a5fa; margin-bottom: 1rem; }
+.row { display: flex; gap: .5rem; }
+input { flex: 1; background: #0f172a; border: 1px solid #334155; border-radius: .4rem; color: #f1f5f9; padding: .5rem .75rem; font-size: .875rem; font-family: inherit; }
+input:focus { outline: 2px solid #2563eb; outline-offset: 1px; }
+button { padding: .5rem 1.1rem; background: #2563eb; color: #fff; border: none; border-radius: .4rem; font-size: .875rem; font-weight: 600; cursor: pointer; font-family: inherit; transition: background .15s; white-space: nowrap; }
+button:hover:not(:disabled) { background: #1d4ed8; }
+button:disabled { opacity: .5; cursor: default; }
+.btn-sm { padding: .3rem .7rem; font-size: .75rem; }
+.btn-danger { background: transparent; border: 1px solid #ef4444; color: #ef4444; }
+.btn-danger:hover { background: #ef444420; }
+.result-box { background: #0f172a; border: 1px solid #334155; border-radius: .4rem; padding: .75rem 1rem; margin-top: 1rem; }
+.short-url { font-size: 1rem; font-weight: 600; color: #60a5fa; word-break: break-all; }
+.long-url  { font-size: .8rem; color: #64748b; margin-top: .2rem; word-break: break-all; }
+.url-list  { display: flex; flex-direction: column; gap: .6rem; }
+.url-item  { display: flex; align-items: center; gap: .75rem; background: #0f172a; border-radius: .5rem; padding: .6rem .9rem; flex-wrap: wrap; }
+.url-item .code  { font-weight: 700; font-size: .9rem; color: #60a5fa; min-width: 70px; }
+.url-item .long  { flex: 1; font-size: .8rem; color: #64748b; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.url-item .clicks{ font-size: .8rem; color: #94a3b8; white-space: nowrap; }
+.url-item .actions { display: flex; gap: .4rem; }
+.empty { color: #475569; font-size: .875rem; }
+.error { color: #f87171; font-size: .85rem; margin-top: .5rem; }
+.copied { color: #22c55e; font-size: .8rem; margin-left: .5rem; }
